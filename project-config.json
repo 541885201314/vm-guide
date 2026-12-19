@@ -1,0 +1,10 @@
+{
+  "name": "vm-guide",
+  "project_name": "定制虚拟机 · 旗舰店导航",
+  "stack": { "frontend": "plain html/css/js", "css_system": "vanilla css" },
+  "locale": "zh-CN",
+  "deployment": { "target": "netlify", "publish": "public", "build": "npm run build" },
+  "shop": "https://zhanyinkeji.site/shop/4OYXTVFE",
+  "price": "13.9",
+  "routes": ["/"]
+}

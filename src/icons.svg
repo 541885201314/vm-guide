@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true" width="0" height="0" focusable="false">
+  <symbol id="i-scan" viewBox="0 0 24 24"><path d="M3 9V3h6v6H3Zm12 0V3h6v6h-6ZM3 21v-6h6v6H3Zm12-6v-1h-1v1h1Zm6-1v3m-4 4h4m-7-2v2m4-4v-1"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15.6 5v-.2c0-1.2-1-2.1-2.3-2.1H5.1a2.4 2.4 0 0 0-2.4 2.4v8.2c0 1.3.9 2.3 2.1 2.3H5"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="m9 15 6-6m-4.7-2.7 1.9-1.9a5.25 5.25 0 1 1 7.4 7.4l-1.9 1.9m-4 4-1.9 1.9a5.25 5.25 0 1 1-7.4-7.4l1.9-1.9"/></symbol>
+  <symbol id="i-ok" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M5.5 18.5 18 6M7 6h11v11"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M3 12h18"/></symbol>
+  <symbol id="i-infinity" viewBox="0 0 24 24"><path d="M12 12C10 9.6 8.4 7 5.8 7a5 5 0 0 0 0 10c4.6 0 7.6-10 12.4-10a5 5 0 1 1 0 10c-2.6 0-4.2-2.6-6.2-5Z"/></symbol>
+  <symbol id="i-update" viewBox="0 0 24 24"><path d="M20.3 9a8.6 8.6 0 0 0-14.5-3.1L3.7 8m0-5v5h5M3.7 15a8.6 8.6 0 0 0 14.5 3.1l2.1-2.1m0 5v-5h-5"/></symbol>
+  <symbol id="i-support" viewBox="0 0 24 24"><path d="M3 14v-2.5a9 9 0 0 1 18 0V16q0 5-5 5h-3"/><rect x="3" y="11" width="4.1" height="7" rx="1.8"/><rect x="16.9" y="11" width="4.1" height="7" rx="1.8"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12m-12 0L18 6"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 6v12m8-12v12" stroke-width="3"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="m7 5 11 7-11 7V5Z"/></symbol>
+  <symbol id="i-android" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M1 17.6C1.1 13.7 3.3 10.3 6.5 8.5L4.6 5.2a.6.6 0 0 1 1-.6l2 3.4a12 12 0 0 1 8.8 0l2-3.4a.6.6 0 1 1 1 .6l-1.9 3.3a10.6 10.6 0 0 1 5.5 9.1Zm6.1-3.3a1.1 1.1 0 1 0 0-2.2 1.1 1.1 0 0 0 0 2.2Zm9.8 0a1.1 1.1 0 1 0 0-2.2 1.1 1.1 0 0 0 0 2.2Z"/></symbol>
+</svg>

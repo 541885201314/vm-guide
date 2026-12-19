@@ -1,0 +1,115 @@
+<svg class="processor" viewBox="0 0 680 580" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="none" focusable="false">
+  <defs>
+    <radialGradient id="aura">
+      <stop stop-color="#217dff" stop-opacity=".7"/><stop offset=".47" stop-color="#164df3" stop-opacity=".27"/><stop offset="1" stop-color="#1d47f0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="spark"><stop stop-color="#fff"/><stop offset=".14" stop-color="#c8ffff"/><stop offset=".34" stop-color="#48baff" stop-opacity=".72"/><stop offset="1" stop-color="#0061ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="flow" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#244ed7"/><stop offset=".35" stop-color="#639aff"/><stop offset=".6" stop-color="#4edaff"/><stop offset="1" stop-color="#04328e"/></linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2=".83">
+      <stop stop-color="#baf9ff"/><stop offset=".18" stop-color="#589dff"/><stop offset=".46" stop-color="#164dca"/><stop offset=".67" stop-color="#082d8e"/><stop offset=".9" stop-color="#1568f8"/><stop offset="1" stop-color="#62d6ff"/>
+    </linearGradient>
+    <linearGradient id="ice" x1=".2" y1="0" x2=".88" y2="1"><stop stop-color="#f5ffff"/><stop offset=".35" stop-color="#89d8ff"/><stop offset=".53" stop-color="#528dfd"/><stop offset=".78" stop-color="#fcffff"/><stop offset="1" stop-color="#119bff"/></linearGradient>
+    <linearGradient id="rim"><stop stop-color="#75f8ff"/><stop offset=".02" stop-color="#298cff"/><stop offset=".08" stop-color="#1349db"/><stop offset=".32" stop-color="#173aa5"/><stop offset=".47" stop-color="#2b8eff"/><stop offset=".5" stop-color="#bffbff"/><stop offset=".53" stop-color="#3799ff"/><stop offset=".64" stop-color="#1952cc"/><stop offset=".84" stop-color="#07175e"/><stop offset=".97" stop-color="#245dea"/><stop offset="1" stop-color="#82ecff"/></linearGradient>
+    <linearGradient id="titanium"><stop stop-color="#496699"/><stop offset=".03" stop-color="#172a53"/><stop offset=".26" stop-color="#0a1736"/><stop offset=".46" stop-color="#2b4575"/><stop offset=".5" stop-color="#80a1d4"/><stop offset=".54" stop-color="#182d55"/><stop offset=".84" stop-color="#07102b"/><stop offset=".975" stop-color="#1b3571"/><stop offset="1" stop-color="#3c6fd1"/></linearGradient>
+    <linearGradient id="board" x2=".9" y2=".83"><stop stop-color="#213f83"/><stop offset=".53" stop-color="#081a48"/><stop offset="1" stop-color="#153680"/></linearGradient>
+    <linearGradient id="logo" x1=".3" y1="0" x2=".2" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#b2eaff"/></linearGradient>
+    <linearGradient id="shaft" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#52ceff" stop-opacity=".8"/><stop offset="1" stop-color="#3279ff" stop-opacity="0"/></linearGradient>
+    <pattern id="weave" width="30" height="16" patternUnits="userSpaceOnUse"><path d="m0 0 30 16M0 16 30 0" stroke="#8ebdff" stroke-width=".7" opacity=".45"/><circle cx="15" cy="8" r="1.4" fill="#73b7ff"/></pattern>
+    <pattern id="notch" width="8" height="25" patternUnits="userSpaceOnUse"><path d="M2 0v25" stroke="#000a2c" stroke-width="4"/><path d="M5 0v25" stroke="#c1e3ff" stroke-width=".8"/></pattern>
+    <filter id="blur" x="-60%" y="-150%" width="220%" height="400%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="8"/></filter>
+    <path id="cap" d="M132 166 319 66Q340 55 361 66L548 166Q569 178 548 190L361 290Q340 301 319 290L132 190Q111 178 132 166Z"/>
+    <path id="side" d="M121.5 178Q121.5 184 132 190L319 290Q340 301 361 290L548 190Q558.5 184 558.5 178V213Q558.5 219 548 225L361 325Q340 336 319 325L132 225Q121.5 219 121.5 213Z"/>
+    <path id="edge" d="M121.5 178Q121.5 184 132 190L319 290Q340 301 361 290L548 190Q558.5 184 558.5 178"/>
+    <path id="border" d="m148 174 179-96q13-7 26 0l179 96q8 4 0 8l-179 96q-13 7-26 0l-179-96q-8-4 0-8Z"/>
+    <g id="traces" stroke="url(#flow)" stroke-width="1.15" stroke-linejoin="round">
+      <path d="M179 326 85 276H-18M184 319l-55-29v-28l-61-33H30l-41-22m210 104-49-26v-41l-74-40M234 292l-54-29v-32l-79-42v-26l-62-33M221 300l-53-28v-33l-77-41-2-22-96-51M179 362l-83-44H58L-7 283M163 343l-78-42H-5M169 393 94 353H51l-86-46M203 413l-84-45H81l-85 45m219 10-60-32H99l-92 49m216-6-50-27h-49l-45 24v22l-79 42m248-50-47-25h-32l-65 35v15L9 521m260-63-48-26h-31l-67 36v23l-89 48m248-69-39-21h-33l-61 32v29l-68 36m223-67-29-16h-32l-65 35v20l-50 27m193-55h-48l-62 33v34"/>
+      <g fill="#87ceff" stroke="none"><circle cx="76" cy="204" r="2.6"/><circle cx="39" cy="130" r="2"/><circle cx="58" cy="318" r="2"/><circle cx="81" cy="368" r="2.5"/><circle cx="79" cy="453" r="2.5"/><circle cx="149" cy="510" r="2"/><circle cx="211" cy="557" r="2.8"/></g>
+    </g>
+    <g id="lit-lines" stroke-linecap="round"><path d="M210 422 151 391H99L7 440M179 326 85 276H-18M290 466l-36-19h-33l-72 38v26l-68 36" stroke="#62caff" stroke-dasharray="18 215" stroke-width="2.4" class="current"/></g>
+    <g id="contact"><path d="M0 0v15l3 1V1" fill="#80b1ea"/><path d="M1 1v12" stroke="#e5ffff" stroke-width="1.4"/></g>
+    <g id="pins">{{pins}}</g>
+    <g id="mount">
+      <use href="#side" fill="url(#titanium)" stroke="#4075cf"/>
+      <use href="#edge" transform="translate(0 28)" stroke="#060f25" stroke-width="3"/>
+      <use href="#edge" transform="translate(0 30)" stroke="#7ab8ff" opacity=".6"/>
+      <path d="m146 205 150 80v15l-150-80zM534 205l-150 80v15l150-80z" fill="url(#notch)"/>
+      <use href="#cap" fill="url(#board)" stroke="url(#ice)" stroke-width="2"/>
+      <use href="#cap" fill="url(#weave)" opacity=".7"/>
+      <use href="#border" stroke="#77c9ff" opacity=".65"/>
+      <use href="#border" transform="translate(34 17.8) scale(.9)" stroke="#2f9dff" stroke-width="2"/>
+      <path d="m161 207 56 30m311-35-52 28" stroke="#89ebff" stroke-width="3"/>
+      <path d="m310 290 12 6m-12 1 12 6m36-7 9-5" stroke="#93fbff" stroke-width="3"/>
+    </g>
+    <g id="circuit-corner" stroke="#b1edff" stroke-width="1.15">
+      <path d="m163 178 44-23h27l55-30m-112 55 27-14h34l26-14m-76 34 19-10h33m-42 16 29-1 22 12m-42-6 55 30h19l43 22m-106-49 42 22h21l28 15"/>
+      <g fill="#b1edff"><circle cx="289" cy="125" r="2.2"/><circle cx="264" cy="152" r="1.9"/><circle cx="240" cy="176" r="1.8"/><circle cx="324" cy="249" r="2.1"/></g>
+    </g>
+    <g id="glint"><ellipse rx="33" ry="8" fill="url(#spark)"/><ellipse rx="6" ry="22" fill="url(#spark)"/><circle r="2" fill="white"/></g>
+    <path id="vm-logo" d="M-101-39h26l22 54 22-54h25l-35 80h-25ZM1 41v-80h25L51 3l25-42h24v80H77V-3L55 31h-9L24-3v44Z"/>
+  </defs>
+  <ellipse cx="337" cy="300" rx="338" ry="294" fill="url(#aura)"/>
+  <g opacity=".39"><use href="#traces"/><use href="#traces" transform="translate(680 -23) scale(-1 1)"/></g>
+  <g opacity=".88"><use href="#lit-lines"/><use href="#lit-lines" transform="translate(680 -23) scale(-1 1)"/></g>
+  <g transform="translate(0 192)">
+    <g opacity=".56" stroke-width="1" stroke="#76b2ff">
+      <use href="#cap" transform="translate(-61.2 -32) scale(1.18)" stroke-dasharray="2 7"/>
+      <use href="#cap" transform="translate(-31 -16) scale(1.09)"/>
+    </g>
+    <use href="#cap" transform="translate(0 30)" fill="#155fff" filter="url(#blur)" opacity=".66"/>
+    <use href="#mount"/>
+    <use href="#edge" transform="translate(0 4)" stroke="#28c1ff" stroke-width="3"/>
+    <use href="#edge" transform="translate(0 4)" stroke="#3088ff" stroke-width="9" filter="url(#blur)"/>
+  </g>
+  <g transform="translate(340 341) scale(.86) translate(-340 -178)">
+    <use href="#side" fill="#040b25" stroke="#317fff"/>
+    <use href="#pins" transform="translate(146 212)"/>
+    <use href="#pins" transform="translate(534 212) scale(-1 1)"/>
+    <use href="#edge" transform="translate(0 14)" stroke="#5ae2ff" stroke-width="5"/>
+    <use href="#edge" transform="translate(0 14)" stroke="#15bcff" stroke-width="10" filter="url(#blur)"/>
+    <use href="#cap" fill="#4eefff" stroke="#76efff"/>
+  </g>
+  <g class="mid-float">
+    <g transform="translate(0 100)">
+      <use href="#mount"/>
+      <use href="#edge" transform="translate(0 5)" stroke="#64edff" stroke-width="2"/>
+      <use href="#edge" transform="translate(0 5)" stroke="#44ccff" stroke-width="12" filter="url(#blur)"/>
+      <use href="#cap" transform="translate(53 26) scale(.84)" fill="#0154ff" stroke="#81ffff" stroke-width="3"/>
+      <use href="#cap" transform="translate(53 26) scale(.84)" fill="#2dcaff" filter="url(#blur)"/>
+    </g>
+    <g transform="translate(340 244) scale(.71) translate(-340 -178)">
+      <use href="#side" fill="url(#rim)" stroke="#b6fcff"/>
+      <use href="#edge" transform="translate(0 16)" stroke="#b1fbff" stroke-width="4"/>
+      <use href="#cap" fill="#80e9ff"/>
+      <use href="#cap" fill="url(#weave)"/>
+    </g>
+    <path d="M160 277V165h360v112L340 373Z" fill="url(#shaft)" opacity=".35"/>
+  </g>
+  <g class="rays" stroke="url(#shaft)" stroke-width="1.6"><path d="M123 221v-97M176 270V90m67 162V11m29 202V63m216 193V37m50 221V87m18 154V123M372 177V27"/></g>
+  <g class="lid-float">
+    <use href="#edge" transform="translate(0 38)" stroke="#246aff" stroke-width="20" filter="url(#blur)"/>
+    <use href="#side" fill="url(#rim)" stroke="url(#ice)" stroke-width="2"/>
+    <use href="#edge" transform="translate(0 29)" stroke="#031b95" stroke-width="4"/>
+    <use href="#edge" transform="translate(0 32)" stroke="#7eeaff" stroke-width="2"/>
+    <use href="#edge" transform="translate(0 6)" stroke="#e0fdff" stroke-width="1.5"/>
+    <path d="M153 212l136 72m111 0 120-64" stroke="#000a59" stroke-width="7" opacity=".65"/>
+    <path d="M153 212l136 72m111 0 120-64" stroke="#60baff" stroke-width="4" stroke-dasharray="1.5 4.5"/>
+    <use href="#cap" fill="url(#shell)" stroke="url(#ice)" stroke-width="3"/>
+    <use href="#cap" fill="url(#weave)" opacity=".47"/>
+    <use href="#border" stroke="#daffff" stroke-width="1.4"/>
+    <use href="#border" transform="translate(7 4) scale(.98)" stroke="#9ad8ff" stroke-dasharray="5 6" opacity=".85"/>
+    <g opacity=".52"><use href="#circuit-corner"/><use href="#circuit-corner" transform="rotate(180 340 178)"/></g>
+    <path d="m135 173 187-100q17-10 36 0l62 33-204 122-81-43q-11-6 0-12Z" fill="#b9faff" opacity=".11"/>
+    <path d="M240 239 439 115l27 14-200 124Z" fill="#ebffff" opacity=".065"/>
+    <g transform="matrix(.89 .475 -.89 .475 340 178)">
+      <use href="#vm-logo" fill="#06167a" transform="translate(6 6)"/>
+      <use href="#vm-logo" fill="#89d6ff" filter="url(#blur)"/>
+      <use href="#vm-logo" fill="url(#logo)" stroke="white" stroke-width="2"/>
+    </g>
+    <use href="#glint" x="154" y="155"/>
+    <use href="#glint" x="519" y="205"/>
+    <use href="#glint" x="341" y="296" class="shine"/>
+  </g>
+  <use href="#glint" x="181" y="322" class="shine"/>
+  <use href="#glint" x="453" y="433"/>
+  <g fill="#79caff" class="dust">{{motes}}</g>
+</svg>

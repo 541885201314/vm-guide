@@ -1,0 +1,11 @@
+/output/
+/.netlify/
+/.playwright-cli/
+/node_modules/
+.env*
+!.env.example
+__pycache__/
+*.log
+*.bak
+*.local
+*.url

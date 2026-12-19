@@ -1,0 +1,11 @@
+{
+  "name": "vm-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node --check src/site.js && node tools/build.mjs",
+    "test": "python tools/verify.py"
+  },
+  "engines": { "node": ">=18" }
+}

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#070c17">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <title>定制虚拟机旗舰店 · 店铺入口与套餐介绍</title>
+  <meta name="description" content="定制虚拟机、定制驱动、定制优化器和优化脚本，¥{{price}} 一次买断。复制店铺链接到浏览器打开，查看套餐与售后说明。">
+  <link rel="icon" type="image/svg+xml" href="./mark.svg">
+  <link rel="stylesheet" href="./site.css">
+  <script src="./site.js" defer></script>
+</head>
+<body id="top">
+  {{icons}}
+  <a class="skip" href="#entry">跳到店铺入口</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="定制虚拟机旗舰店，返回顶部"><img src="./mark.svg" width="35" height="35" alt="">定制虚拟机<span>旗舰店</span></a>
+      <nav aria-label="页面导航">
+        <a href="#entry" aria-current="location">店铺入口</a>
+        <a href="#package">套餐内容</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+      <a class="qr-link" href="./shop.png" data-qr>{{scan}}扫码进店</a>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="entry" aria-labelledby="title">
+      <div class="wrap stage">
+        <div class="intro">
+          <div class="kicker">{{android}}<span>安卓工具套装</span><i></i><span lang="en">ANDROID</span></div>
+          <h1 id="title">定制虚拟机</h1>
+          <p class="lead">预装运行环境，配齐定制驱动、优化器和优化脚本。</p>
+          <div class="offer">
+            <strong class="price"><span>¥</span>{{price}}</strong>
+            <span class="payment">全套买断<span>无需续费</span></span>
+          </div>
+          <ul class="perks" aria-label="套餐权益">
+            <li>{{infinity}}永久使用</li><li>{{update}}永久更新</li><li>{{support}}永久售后</li>
+          </ul>
+          <div class="gateway" id="gateway">
+            <div class="instructions"><p id="guide">{{globe}}复制店铺链接，粘贴到浏览器打开</p><a class="visit" href="{{shop}}" target="_blank" rel="noopener noreferrer">直接打开{{external}}</a></div>
+            <div class="bar">
+              <div class="address">{{link}}<span id="url" tabindex="0" dir="ltr">{{shop}}</span></div>
+              <button class="copy" type="button" data-copy hidden aria-describedby="guide">{{copy}}{{ok}}<span>一键复制</span></button>
+            </div>
+            <p id="manual" class="manual" tabindex="-1" hidden>请长按上方完整网址，选择「复制」，再粘贴到浏览器地址栏。电脑可按 Ctrl+C 或 ⌘C。</p>
+            <noscript><p class="manual">长按或选中上方网址手动复制，也可选择「直接打开」。</p></noscript>
+          </div>
+        </div>
+        <div class="scene">
+          <div class="drawing" aria-hidden="true">{{processor}}</div>
+          <button type="button" class="motion" hidden aria-label="暂停动画" title="暂停动画">{{pause}}{{play}}</button>
+        </div>
+      </div>
+    </section>
+    <section class="wrap packages" id="package" aria-labelledby="package-title">
+      <div class="section-head">
+        <h2 id="package-title">套餐内容</h2>
+        <p>四项工具已全部包含，无需单独购买</p>
+      </div>
+      <div class="tools">
+        <article class="tool"><div class="mini" aria-hidden="true">{{machine}}</div>
+          <h3>定制虚拟机</h3><p>预装 Root 环境与模块管理工具，集中管理插件、脚本和系统配置。</p>
+        </article>
+        <article class="tool"><div class="mini" aria-hidden="true">{{chip}}</div>
+          <h3>定制驱动</h3><p>配合虚拟机调用硬件虚拟化能力，支持查看运行负载和读写状态。</p>
+        </article>
+        <article class="tool"><div class="mini" aria-hidden="true">{{meter}}</div>
+          <h3>定制优化器</h3><p>按应用调整性能和兼容性配置，帮助排查部分机型的黑屏、闪退问题。</p>
+        </article>
+        <article class="tool"><div class="mini" aria-hidden="true">{{scriptTile}}</div>
+          <h3>定制优化脚本</h3><p>将常用的后台管理和性能调度设置整理成脚本，减少重复操作。</p>
+        </article>
+      </div>
+    </section>
+    <section class="wrap faq" id="faq" aria-labelledby="faq-title">
+      <div class="faq-aside">
+        <h2 id="faq-title">常见问题</h2>
+        <p>其他问题可在店铺的「客服服务中心」咨询。</p>
+        <a class="visit" href="{{shop}}" target="_blank" rel="noopener noreferrer">前往店铺{{external}}</a>
+      </div>
+      <div class="answers">
+        <details><summary>复制之后，怎么找到这款套餐？</summary><p>切换到手机自带浏览器或电脑浏览器，点地址栏，粘贴链接并打开。在店铺选择「定制虚拟机-定制驱动-定制优化器」分类，核对 ¥{{price}} 套餐后再下单。</p></details>
+        <details><summary>点了复制没有反应怎么办？</summary><p>在<a href="#gateway">店铺入口</a>长按完整网址，选择「复制」；电脑上选中网址，按 Ctrl+C 或 ⌘C。也可以点「直接打开」，或用另一台设备扫描页面顶部的店铺二维码。</p></details>
+        <details><summary>¥{{price}} 包含哪些权益？后续还要付费吗？</summary><p>这笔费用包含虚拟机、配套驱动、优化器和优化脚本。一次购买，享有这套产品的永久使用权、永久更新和永久售后，不另收续费。</p></details>
+        <details><summary>我的手机能用吗？</summary><p>这套工具面向安卓设备。机型、处理器和系统版本都会影响兼容性。下单前可将机型、安卓版本及想使用的应用名称发给店铺客服，先确认适配情况。</p></details>
+        <details><summary>购买后怎么下载、更新或联系售后？</summary><p>返回店铺的「订单查询」，按订单中的交付说明获取产品。更新或使用时遇到问题，备好订单号、机型和问题截图，通过「客服服务中心」联系售后。</p></details>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap foot"><span><img src="./mark.svg" alt="" width="23" height="23">定制虚拟机旗舰店</span><a href="#top">返回顶部{{up}}</a></div></footer>
+  <div class="dock" hidden><strong>¥{{price}} <small>全套买断</small></strong><button class="copy" type="button" data-copy hidden>{{copy}}{{ok}}<span>复制店铺链接</span></button></div>
+  <div class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <dialog aria-labelledby="qr-title" aria-describedby="qr-help" id="qr-modal">
+    <button type="button" class="close" aria-label="关闭二维码" autofocus>{{close}}</button>
+    <h2 id="qr-title">扫码进店</h2>
+    <p id="qr-help">用手机相机扫描，在浏览器中打开店铺</p>
+    <img class="qr-image" src="./shop.png" width="222" height="222" alt="定制虚拟机旗舰店二维码">
+    <a class="visit" href="{{shop}}" target="_blank" rel="noopener noreferrer">直接打开店铺{{external}}</a>
+  </dialog>
+</body>
+</html>
