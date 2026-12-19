@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync, mkdirSync, readdirSync, lstatSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, lstatSync, rmSync } from 'node:fs';
 import { gzipSync } from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 import { miniatures } from '../src/miniatures.mjs';
@@ -52,6 +52,12 @@ const offline=html.replace('<link rel="stylesheet" href="./site.css">',()=>`<sty
   .replace('</body>',()=>`<script>${files['site.js']}</script></body>`)
   .replaceAll('./shop.png',dataUrl('shop.png','image/png')).replaceAll('./mark.svg',dataUrl('mark.svg','image/svg+xml'));
 writeFileSync('output/店铺导航页.html',offline);
+// GitHub Pages serves this tracked directory directly from the main branch.
+rmSync('docs',{recursive:true,force:true});
+mkdirSync('docs',{recursive:true});
+for (const name of ['index.html','site.css','site.js','mark.svg','shop.png']) writeFileSync('docs/'+name,files[name]);
+writeFileSync('docs/.nojekyll','');
+for (const name of ['index.html','site.css','site.js','mark.svg','shop.png']) assert(readFileSync('docs/'+name).equals(Buffer.isBuffer(files[name]) ? files[name] : Buffer.from(files[name])),'Pages copy differs: '+name);
 const bytes=Object.values(report).reduce((n,row)=>n+row.bytes,0);
 writeFileSync('output/checks/deploy-report.json',JSON.stringify({target:config.deployment.target,build:'pass',bytes,files:report,requiredEnv:[],network:'no external assets',deployment:'not part of build'},null,2));
 writeFileSync('output/checks/frontend-report.json',JSON.stringify({routes:['/'],components:['Header','ShopEntry','ProcessorStack','PackageList','FAQ','CopyDock','QrDialog'],stack:config.stack,dependencies:[],assets:'Original inline SVG; local QR; system Chinese fonts',breakpoints:[359,410,555,800,945,1100],interactionTesting:'See browser-report.json'},null,2));

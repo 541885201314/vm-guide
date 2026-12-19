@@ -33,7 +33,15 @@ npm run build
 
 如需运行完整的本地回归检查，请在 Python 环境安装 Playwright、Chromium、NumPy 和 OpenCV。执行 `npm run build` 后运行 `npm test`。测试使用临时回环地址和模拟剪贴板，不访问结算流程。检查结果在 `output/checks/`，手机和桌面预览在 `output/playwright/`。这不是不同品牌手机的真机认证。
 
-正式发布只需要 `public/`，详见[上线与回滚](DEPLOYMENT.md)。
+## GitHub Pages 上线
+
+- 公开网址：<https://541885201314.github.io/vm-guide/>
+- 源码仓库：<https://github.com/541885201314/vm-guide>
+- GitHub Pages 直接发布主分支 `main` 下的 `docs/`，每次推送自动更新。页面是纯静态文件，不需要构建服务器。
+- 改价或改店铺链接：编辑 `project-config.json`，运行 `npm run build` 和 `npm test`，再把更新后的源码与生成的 `docs/` 一起提交、推送到 `main`。`public/` 与 `docs/` 由同一次构建同步产出。
+- 改界面：编辑 `src/`，然后重新构建并测试；不要直接改生成后的网页文件。已发起浏览器访问时，新版本生效可能需要等待 Pages 的公开缓存刷新。
+
+正式发布使用仓库中的 `docs/`；`public/` 是同样的静态产物，供其他静态托管或本地验收使用。详见[上线与回滚](DEPLOYMENT.md)。
 
 ## 本机交付文件
 
